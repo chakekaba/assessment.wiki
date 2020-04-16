@@ -25,4 +25,4 @@ Chrome でしか動作しません。
 - {userName}のいいところは優しさです。{userName}の優しい雰囲気や立ち振る舞いに多くの人が癒やされています。
 
 ### 診断結果
-[こちら] (https://chakekaba.github.io/assessment/assessment.html)
+[ こちら ] (https://chakekaba.github.io/assessment/assessment.html)
